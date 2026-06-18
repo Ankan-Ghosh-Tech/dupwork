@@ -1,0 +1,31 @@
+
+/* VIDEO */
+.bg-video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    opacity: 0.6;
+}
+
+.service-card{
+    transition: all 0.3s;
+}
+.service-card:hover{
+    transform: rotate(-3deg);
+}
+
+.service-card:hover .go-service-arrow{
+    color: #0084ff;
+}
+
+.go-service-arrow{
+    transition: all 0.3s;
+}
+
+.go-service-arrow:hover{
+    transform: scale(1.1);
+}

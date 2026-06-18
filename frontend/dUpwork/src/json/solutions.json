@@ -1,0 +1,174 @@
+{
+  "solutions": [
+    {
+      "title": "Data Analysis",
+      "subtitle": "Turn Data Into Decisions",
+      "description": "Transform raw data into meaningful insights through dashboards, analytics, and reporting solutions that drive business growth.",
+      "services": [
+        "Business Intelligence",
+        "Data Visualization",
+        "Dashboard Development",
+        "Predictive Analytics"
+      ],
+      "outcomes": [
+        "Data-driven decisions",
+        "Improved business visibility",
+        "Better forecasting"
+      ],
+      "icon": "📊"
+    },
+    {
+      "title": "Development",
+      "subtitle": "Build Modern Digital Products",
+      "description": "Create scalable web, mobile, and backend solutions tailored to your business requirements.",
+      "services": [
+        "Web Development",
+        "Mobile App Development",
+        "API Development",
+        "Full Stack Development"
+      ],
+      "outcomes": [
+        "Faster digital growth",
+        "Scalable applications",
+        "Improved user experience"
+      ],
+      "icon": "💻"
+    },
+    {
+      "title": "Video, Picture",
+      "subtitle": "Create Impactful Visual Content",
+      "description": "Enhance your brand with professional video editing, photography, and creative visual assets.",
+      "services": [
+        "Video Editing",
+        "Motion Graphics",
+        "Photo Editing",
+        "Product Photography"
+      ],
+      "outcomes": [
+        "Stronger brand presence",
+        "Higher audience engagement",
+        "Professional visual identity"
+      ],
+      "icon": "🎬"
+    },
+    {
+      "title": "Cyber Security",
+      "subtitle": "Protect Your Digital Assets",
+      "description": "Identify vulnerabilities, strengthen security infrastructure, and safeguard sensitive business data.",
+      "services": [
+        "Security Audits",
+        "Penetration Testing",
+        "Network Security",
+        "Risk Assessment"
+      ],
+      "outcomes": [
+        "Reduced security risks",
+        "Improved compliance",
+        "Enhanced data protection"
+      ],
+      "icon": "🔒"
+    },
+    {
+      "title": "Online Software Fix",
+      "subtitle": "Resolve Technical Issues Fast",
+      "description": "Quickly diagnose and fix software issues to keep your systems running smoothly and efficiently.",
+      "services": [
+        "Bug Fixing",
+        "Software Troubleshooting",
+        "Performance Optimization",
+        "Remote Technical Support"
+      ],
+      "outcomes": [
+        "Reduced downtime",
+        "Improved performance",
+        "Reliable software systems"
+      ],
+      "icon": "🛠️"
+    },
+    {
+      "title": "Database Management",
+      "subtitle": "Manage Data Efficiently",
+      "description": "Design, optimize, and maintain databases that support secure and scalable business operations.",
+      "services": [
+        "Database Design",
+        "SQL Development",
+        "Data Migration",
+        "Database Administration"
+      ],
+      "outcomes": [
+        "Faster database performance",
+        "Improved data integrity",
+        "Secure data storage"
+      ],
+      "icon": "🗄️"
+    },
+    {
+      "title": "Business Consulting",
+      "subtitle": "Accelerate Business Growth",
+      "description": "Gain strategic guidance to improve processes, increase efficiency, and unlock new opportunities.",
+      "services": [
+        "Business Strategy",
+        "Market Research",
+        "Digital Transformation",
+        "Growth Planning"
+      ],
+      "outcomes": [
+        "Improved profitability",
+        "Operational efficiency",
+        "Sustainable growth"
+      ],
+      "icon": "📈"
+    },
+    {
+      "title": "UX-UI Designs",
+      "subtitle": "Design Experiences Users Love",
+      "description": "Craft intuitive interfaces and engaging user experiences that increase satisfaction and conversions.",
+      "services": [
+        "User Interface Design",
+        "User Experience Research",
+        "Wireframing",
+        "Prototyping"
+      ],
+      "outcomes": [
+        "Better user engagement",
+        "Higher conversion rates",
+        "Consistent design systems"
+      ],
+      "icon": "🎨"
+    },
+    {
+      "title": "Small Bug Fixes",
+      "subtitle": "Fix Problems Before They Grow",
+      "description": "Address frontend, backend, API, and database issues quickly to maintain application stability.",
+      "services": [
+        "Frontend Bug Fixes",
+        "Backend Bug Fixes",
+        "API Issue Resolution",
+        "Database Error Fixes"
+      ],
+      "outcomes": [
+        "Improved reliability",
+        "Better application performance",
+        "Reduced user complaints"
+      ],
+      "icon": "🐞"
+    },
+    {
+      "title": "Custom Solutions",
+      "subtitle": "Build Exactly What You Need",
+      "description": "Develop tailored software, automation systems, and AI-powered solutions designed around your business goals.",
+      "services": [
+        "Custom Software Development",
+        "Workflow Automation",
+        "AI Integration",
+        "Enterprise Applications"
+      ],
+      "outcomes": [
+        "Increased efficiency",
+        "Competitive advantage",
+        "Scalable business processes"
+      ],
+      "icon": "⚙️"
+    }
+  ]
+}

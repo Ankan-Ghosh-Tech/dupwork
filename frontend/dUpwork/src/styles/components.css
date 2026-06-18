@@ -1,0 +1,14 @@
+.login-btn{
+    transition: all 0.3s;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-btn:hover{
+    transform: scale(1.07);
+    color: #0a498d;
+}
+
+.signup-btn{
+    transition: 0.3s all;
+}

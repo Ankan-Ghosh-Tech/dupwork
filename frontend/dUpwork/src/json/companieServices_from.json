@@ -1,0 +1,607 @@
+{
+  "services": [
+    {
+      "serviceTitle": "Data Analysis",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Business Intelligence",
+            "Data Visualization",
+            "Dashboard Development",
+            "Predictive Analytics",
+            "Data Cleaning",
+            "Reporting & Insights"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Development",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Web Development",
+            "Mobile App Development",
+            "API Development",
+            "Frontend Development",
+            "Backend Development",
+            "Full Stack Development"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Video, Picture",
+      "fields": [
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Video Editing",
+            "Motion Graphics",
+            "Photo Editing",
+            "Color Grading",
+            "Thumbnail Design",
+            "Product Photography"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Cyber Security",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Security Audits",
+            "Vulnerability Assessment",
+            "Penetration Testing",
+            "Network Security",
+            "Security Monitoring",
+            "Risk Assessment"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Online Software Fix",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Bug Fixing",
+            "Software Troubleshooting",
+            "OS setup",
+            "Performance Optimization",
+            "Remote Technical Support",
+            "System Configuration"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Database Management",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Company Name",
+          "name": "companyName",
+          "type": "text",
+          "required": false
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Database Design",
+            "Database Optimization",
+            "SQL Development",
+            "Data Migration",
+            "Backup & Recovery",
+            "Database Administration"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Business Consulting",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Business Strategy",
+            "Process Optimization",
+            "Market Research",
+            "Digital Transformation",
+            "Operations Consulting",
+            "Growth Planning"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "UX-UI Designs",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "User Interface Design",
+            "User Experience Research",
+            "Wireframing",
+            "Prototyping",
+            "Design Systems",
+            "Mobile App Design"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Small Bug Fixes",
+      "fields": [
+        {
+          "label": "Project Manager Name",
+          "name": "projectManagerName",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Choose Project Type",
+          "name": "projectType",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Frontend Bug Fixes",
+            "Backend Bug Fixes",
+            "API Issue Resolution",
+            "Database Error Fixes",
+            "Performance Fixes",
+            "Cross-Browser Fixes"
+          ]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    },
+
+    {
+      "serviceTitle": "Custom Solutions",
+      "fields": [
+        {
+          "label": "User Type",
+          "name": "clientType",
+          "type": "select",
+          "required": true,
+          "options": ["Client", "Student"]
+        },
+        {
+          "label": "Project Title",
+          "name": "projectTitle",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Skills Required",
+          "name": "skillsRequired",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Detailed Description",
+          "name": "projectDescription",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "label": "Project Budget Estimate",
+          "name": "projectBudget",
+          "type": "number",
+          "required": true
+        },
+        {
+          "label": "Last Date Of The Project",
+          "name": "projectDuration",
+          "type": "date",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

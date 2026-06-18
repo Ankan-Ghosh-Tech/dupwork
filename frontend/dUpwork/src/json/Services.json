@@ -1,0 +1,128 @@
+{
+  "allServices_data": [
+    {
+      "title": "Data Analysis",
+      "icon" : "analytics",
+      "serviceTypes": [
+        "Business Intelligence",
+        "Data Visualization",
+        "Dashboard Development",
+        "Predictive Analytics",
+        "Data Cleaning",
+        "Reporting & Insights"
+      ]
+    },
+    {
+      "title": "Development",
+      "icon": "code",
+      "serviceTypes": [
+        "Web Development",
+        "Mobile App Development",
+        "API Development",
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack Development"
+      ]
+    },
+    {
+      "title": "Video, Picture",
+      "icon": "photo_camera",
+      "serviceTypes": [
+        "Video Editing",
+        "Motion Graphics",
+        "Photo Editing",
+        "Color Grading",
+        "Thumbnail Design",
+        "Product Photography"
+      ]
+    },
+    {
+      "title": "Cyber Security",
+      "icon": "security",
+      "serviceTypes": [
+        "Security Audits",
+        "Vulnerability Assessment",
+        "Penetration Testing",
+        "Network Security",
+        "Security Monitoring",
+        "Risk Assessment"
+      ]
+    },
+    {
+      "title": "Online Software Fix",
+      "icon": "build",
+      "serviceTypes": [
+        "Bug Fixing",
+        "Software Troubleshooting",
+        "OS Setup",
+        "Performance Optimization",
+        "Remote Technical Support",
+        "System Configuration"
+      ]
+    },
+    {
+      "title": "Database Management",
+      "icon": "database",
+      "serviceTypes": [
+        "Database Design",
+        "Database Optimization",
+        "SQL Development",
+        "Data Migration",
+        "Backup & Recovery",
+        "Database Administration"
+      ]
+    },
+    {
+      "title": "Business Consulting",
+      "icon": "business_center",
+      "serviceTypes": [
+        "Business Strategy",
+        "Process Optimization",
+        "Market Research",
+        "Digital Transformation",
+        "Operations Consulting",
+        "Growth Planning"
+      ]
+    },
+    {
+      "title": "UX-UI Designs",
+      "icon": "design_services",
+      "serviceTypes": [
+        "User Interface Design",
+        "User Experience Research",
+        "Wireframing",
+        "Prototyping",
+        "Design Systems",
+        "Mobile App Design"
+      ]
+    },
+    {
+      "title": "Small Bug Fixes",
+      "icon": "bug_report",
+      "serviceTypes": [
+        "Frontend Bug Fixes",
+        "Backend Bug Fixes",
+        "API Issue Resolution",
+        "Database Error Fixes",
+        "Performance Fixes",
+        "Cross-Browser Fixes"
+      ]
+    },
+    {
+      "title": "Custom Solutions",
+      "icon": "settings_suggest",
+      "serviceTypes": [
+        "Custom Software Development",
+        "Workflow Automation",
+        "AI Integration",
+        "SaaS Solutions",
+        "Enterprise Applications",
+        "Technical Consultation"
+      ]
+    }
+  ]
+}
+
+
+
+
